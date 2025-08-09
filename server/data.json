@@ -1,0 +1,70 @@
+{
+  "candidates": [
+    {
+      "id": "c1",
+      "name": "Rohit Sharma",
+      "email": "rohit@example.com",
+      "role": "Frontend Intern"
+    },
+    {
+      "id": "c2",
+      "name": "Smriti Mandhana",
+      "email": "smriti@example.com",
+      "role": "Backend Intern"
+    },
+    {
+      "id": "cme2s5p8f",
+      "name": "tester",
+      "email": "srakshaypranav19@gmail.com",
+      "role": "engineer"
+    },
+    {
+      "id": "cme2t7y86",
+      "name": "tester2",
+      "email": "test",
+      "role": "engineer"
+    }
+  ],
+  "interviews": [
+    {
+      "id": "ime2s6chv",
+      "candidateId": "cme2s5p8f",
+      "datetime": "2025-08-08T20:07",
+      "notes": "test interview",
+      "roomId": "room-me2s6chv",
+      "status": "scheduled"
+    },
+    {
+      "id": "ime2snlmu",
+      "candidateId": "c1",
+      "datetime": "2025-08-08T20:21",
+      "notes": "",
+      "roomId": "room-me2snlmu",
+      "status": "scheduled"
+    },
+    {
+      "id": "ime2t501e",
+      "candidateId": "c2",
+      "datetime": "2025-08-08T20:33",
+      "notes": "",
+      "roomId": "room-me2t501e",
+      "status": "scheduled"
+    },
+    {
+      "id": "ime2t87nd",
+      "candidateId": "cme2t7y86",
+      "datetime": "2025-08-08T20:36",
+      "notes": "",
+      "roomId": "room-me2t87nd",
+      "status": "scheduled"
+    },
+    {
+      "id": "ime3nfebs",
+      "candidateId": "c1",
+      "datetime": "2025-08-10T10:41",
+      "notes": "",
+      "roomId": "room-me3nfebs",
+      "status": "scheduled"
+    }
+  ]
+}
